@@ -15,5 +15,6 @@ a:focus-visible { outline: 3px solid #8b181d; outline-offset: 4px; }
 .brand { color: #8b181d; font-weight: 650; }
 .cards { list-style: none; padding: 0; margin: 2rem 0; }
 .cards li { padding: 1.5rem; border: 1px solid #ded7cf; border-radius: .75rem; background: #fff; }
+.cards li + li { margin-top: 1rem; }
 footer { border-top: 1px solid #ded7cf; margin-top: 2.5rem; padding-top: 1.25rem; color: #514944; }
 @media (max-width: 480px) { main { padding: 2rem 1rem; } }

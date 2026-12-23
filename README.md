@@ -6,9 +6,9 @@ Website: https://longkunz.github.io/app-policies/
 
 ## Các ứng dụng
 
-| Ứng dụng | Privacy policy |
-| --- | --- |
-| Tết Countdown | https://longkunz.github.io/app-policies/tet-countdown/privacy/ |
+| Ứng dụng | Privacy policy | Terms of Service |
+| --- | --- | --- |
+| Tết Countdown | https://longkunz.github.io/app-policies/tet-countdown/privacy/ | https://longkunz.github.io/app-policies/tet-countdown/terms/ |
 
 ## Cấu trúc và route
 
@@ -19,6 +19,8 @@ tet-countdown/
   index.html                       # Trang thông tin ứng dụng
   privacy/
     index.html                     # /tet-countdown/privacy/
+  terms/
+    index.html                     # /tet-countdown/terms/
 ```
 
 Mỗi app dùng một slug riêng, chữ thường và dấu gạch ngang. Chính sách privacy luôn ở `/<app-slug>/privacy/`, bên dưới đường dẫn website. Khi bổ sung loại tài liệu khác, dùng thư mục riêng như `/<app-slug>/terms/` hoặc `/<app-slug>/support/` và tạo nội dung phù hợp trước khi liên kết.
